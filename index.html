@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./scripts.js" defer></script>
+    <title>Lab3</title>
+</head>
+<body>
+    <table>
+        <thead>
+            <tr>
+                <th>Имя</th>
+                <th>Телефон</th>
+                <th>Почта</th>
+                <th>Интересы</th>
+                <td>Действия</td>
+            </tr>
+        </thead>
+        <tbody id="table-body">
+            <!-- Сюда будут добавляться строки -->
+        </tbody>
+    </table>
+
+    <p id="error-msg">Ошибка заполнения данных!</p>
+    <!-- <form id="data-form"> -->
+        <div class="form-group">
+            <input type="text" id="name" placeholder="Имя">
+            <input type="text" id="email" placeholder="Email">
+            <input type="text" id="phone" placeholder="Телефон">
+            <input type="text" id="info" placeholder="Интересы">
+            <button type="submit" id="add-btn">Добавить</button>
+        </div>
+    <div id="slider">
+        <div id="slider__line">
+            <img src="./images/Paint1.jfif"
+                alt="фото">
+            <img src="./images/Paint2.jfif"
+                alt="фото">
+            <img src="./images/Paint3.jfif"
+                alt="фото">
+            <img src="./images/Paint4.jfif"
+                alt="фото">
+        </div>
+
+        <button id="next-btn">next</button>
+        <button id="prev-btn">prev</button>
+    </div>
+    <!-- </form> -->
+</body>
+</html>

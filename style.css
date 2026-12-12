@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+th, td {
+    border: 2px solid #777777;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #ffffff;
+}
+
+.error {
+    border: 1px solid red;
+}
+
+#error-msg {
+    display: none;
+}
+
+
+
+#slider {
+    margin-top: 50px;
+    margin-left: 100px;
+    width: 500px;
+    height: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+#slider__line {
+    /* padding-top: 50px; */
+    display: flex;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: left 1.5s ease-in-out;
+}
+
+#slider__line img {
+    width: 500px;
+    height: 300px;
+}
+
+#next-btn, #prev-btn {
+    /* padding-top: 50px; */
+    position: absolute;
+    top: 0;
+    height: 100%;
+    background-color: rgba(130, 130, 130, 0.5);
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#next-btn {
+    right: 0;
+}
+
+#prev-btn {
+    left: 0;
+}
